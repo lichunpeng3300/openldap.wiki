@@ -1,4 +1,4 @@
-
+```
 #
 # See slapd-config(5) for details on configuration options.
 # This file should NOT be world readable.
@@ -180,3 +180,4 @@ olcRootPW: {SSHA}hnxiKpbSXyzF1sazYma5FBlkdD39dpU6
 olcDbDirectory:	/var/lib/ldap
 olcDbIndex: objectClass eq,pres
 olcDbIndex: ou,cn,mail,surname,givenname eq,pres,sub
+```
